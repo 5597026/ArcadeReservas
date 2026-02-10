@@ -1,0 +1,43 @@
+/* MANUAL DE ESTILO - ARCADE RESERVAS */
+
+.root {
+    /* Colores principales */
+    -fx-primary-color: #4B5EFC;
+    -fx-secondary-color: #FF1F1F;
+    -fx-bg-dark: #000000;
+    -fx-bg-light: #F5F5F5;
+    -fx-text-white: #FFFFFF;
+    -fx-text-dark: #1A1A1A;
+}
+
+/* Estilo para los botones de reserva  */
+.button-reservar {
+    -fx-background-color: -fx-primary-color;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-padding: 8 20;
+}
+
+/* Estilo para el botón cuando ya está reservado  */
+.button-reservado {
+    -fx-background-color: -fx-secondary-color;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-padding: 8 20;
+}
+
+/* Estilo para la barra de navegación de plataformas */
+.nav-bar {
+    -fx-background-color: #E0E0E0;
+    -fx-padding: 10;
+}
+
+/* Tipografía de los títulos de los juegos */
+.game-title {
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-dark;
+}
